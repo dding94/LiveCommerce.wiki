@@ -1,1 +1,3 @@
-Welcome to the LiveCommerce wiki!
+
+### 트러블 슈팅 & 기술 선택 과정
+- 
